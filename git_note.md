@@ -5,3 +5,4 @@ Git is a distributed version control system used to track changes in files and c
 
 *GitHub:*  
 GitHub is an online platform for hosting Git repositories. It provides remote storage, collaboration tools (pull requests, issues), and a web interface to view code.
+Git helps developers work together easily.
